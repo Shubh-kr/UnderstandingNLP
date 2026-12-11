@@ -1,0 +1,10 @@
+# Python 3.7. Written in 2019 against standalone Keras on TensorFlow 1.x and spaCy 2.
+# Pins are inferred from the APIs the notebooks use (keras.preprocessing, tf.compat.v1
+# warnings, spacy.lemmatizer.Lemmatizer with LEMMA_INDEX), not from a lock file.
+numpy==1.16.6
+tensorflow==1.14.0
+keras==2.2.5
+matplotlib==3.1.1
+spacy==2.1.8            # then: python -m spacy download en_core_web_sm
+nltk==3.4.5
+jupyter
